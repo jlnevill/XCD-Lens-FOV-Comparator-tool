@@ -296,7 +296,7 @@
 
   <footer>
     <b>Method:</b> FOV = 2·atan( crop_dimension / (2 × focal_length) ), computed against the active crop's dimensions, fitted inside the X2D's 43.8 × 32.9mm native sensor area.
-    FF-equivalent focal length uses the 0.79× crop factor. Zoom lenses (E-series, 35-75) expose a range slider.
+    FF-equivalent focal length uses the 0.79× crop factor. Zoom lenses (20-35E, 35-100E, 35-75) expose a range slider.
     Image Overlay treats the uploaded photo as the full frame shot at the "Shot at" focal length, then draws each selected lens's frame as 1/focal-length scaling, cropped to the active ratio.<br>
     <b>OEM cross-check:</b> Lenses use Hasselblad's measured effective focal lengths rather than nominal marketing numbers — verified against Hasselblad's own published FOV table, matching to within rounding on all diag/hor/vert values.<br>
     <b>Note:</b> figures are geometric approximations from nominal focal lengths — real optics have field curvature and slight breathing that this simulator does not model.
@@ -311,6 +311,7 @@ const CROP = 0.79;
 const LENSES = [
   {id:'20-35e', name:'XCD 3.2-4.5/20-35E', series:'E', fMin:20, fMax:35, ap:'f/3.2-4.5', filter:77, color:'#4dd8e6'},
   {id:'35-100e', name:'XCD 2.8-4/35-100E', series:'E', fMin:36.0, fMax:97.0, ap:'f/2.8-4', filter:86, color:'#2fb8c4'},
+  {id:'65e', name:'XCD 1.7/65E', series:'E', fMin:64.7, fMax:64.7, ap:'f/1.7', filter:82, color:'#9eeef5'},
 
   {id:'25v', name:'XCD 2.5/25V', series:'V', fMin:25, fMax:25, ap:'f/2.5', filter:72, color:'#f5a623'},
   {id:'38v', name:'XCD 2.5/38V', series:'V', fMin:38, fMax:38, ap:'f/2.5', filter:72, color:'#ffb454'},
@@ -333,7 +334,7 @@ const LENSES = [
 ];
 
 const SERIES_LABEL = {
-  E:'E — EXCLUSIVE (ZOOM)', V:'V — VERSATILE', P:'P — PORTABLE', O:'ORIGINAL GENERATION'
+  E:'E — EXCLUSIVE', V:'V — VERSATILE', P:'P — PORTABLE', O:'ORIGINAL GENERATION'
 };
 
 const PRESETS = {

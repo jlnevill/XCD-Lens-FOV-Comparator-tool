@@ -4,7 +4,7 @@
 
 A browser-based field-of-view comparator for the **Hasselblad XCD** lens lineup on the **X2D / X2D II** (43.8 × 32.9 mm sensor, 0.79× crop factor).
 
-Pick any combination of the 18 current XCD lenses. The tool shows how their framing compares as a top-down angle wedge, as nested frames at a chosen subject distance, or as framelines drawn on your own photo. It also gives a table of horizontal, vertical and diagonal FOV for each lens. Zooms can be set to any point in their range, and every view recalculates for six sensor crop ratios.
+Pick any combination of the 19 current XCD lenses. The tool shows how their framing compares as a top-down angle wedge, as nested frames at a chosen subject distance, or as framelines drawn on your own photo. It also gives a table of horizontal, vertical and diagonal FOV for each lens. Zooms can be set to any point in their range, and every view recalculates for six sensor crop ratios.
 
 The tool is a single self-contained HTML file. There's nothing to install and no account, and once the page has loaded it works offline, so you can check a kit's coverage in the field without signal.
 
@@ -12,7 +12,7 @@ The tool is a single self-contained HTML file. There's nothing to install and no
 
 ## Features
 
-- **All 18 current XCD lenses**, grouped by series (V, P, E and the original generation), each with its own colour.
+- **All 19 current XCD lenses**, grouped by series (V, P, E and the original generation), each with its own colour.
 - **Zoom sliders** for the 20-35E, 35-100E and 35-75: every view follows the exact focal length you set.
 - **Six crop ratios**: 4:3 native, 3:2, XPan 65:24, 1:1, 5:4 and 16:9. All are fitted inside the native sensor area, as the in-camera and Phocus crop guides are.
 - **Three views:**
@@ -41,7 +41,7 @@ FOV = 2 · atan( crop_dimension / (2 × focal_length) )
 
 using the active crop's width, height or diagonal. Full-frame equivalents use the 0.79× crop factor.
 
-Where Hasselblad's measured effective focal length differs from the marketing name, the tool uses the measured value: for example, the 45P is 46.2 mm and the 35-100E is 36–97 mm. These were cross-checked against Hasselblad's published FOV table and match it to within rounding. In the Image Overlay, framelines are scaled by *shot-at focal length ÷ lens focal length* and then fitted to the active crop. This means a longer lens's frame always sits exactly inside a wider lens's frame.
+Where Hasselblad's measured effective focal length differs from the marketing name, the tool uses the measured value: for example, the 45P is 46.2 mm, the 65E is 64.7 mm and the 35-100E is 36–97 mm. These were cross-checked against Hasselblad's published FOV table and match it to within rounding. In the Image Overlay, framelines are scaled by *shot-at focal length ÷ lens focal length* and then fitted to the active crop. This means a longer lens's frame always sits exactly inside a wider lens's frame.
 
 ### Lens data used
 
@@ -49,6 +49,7 @@ Where Hasselblad's measured effective focal length differs from the marketing na
 |---|---|---|---|---|---|
 | XCD 3.2-4.5/20-35E | E | 20–35 mm | 16–28 mm | f/3.2–4.5 | 77 mm |
 | XCD 2.8-4/35-100E | E | 36–97 mm | 28–77 mm | f/2.8–4 | 86 mm |
+| XCD 1.7/65E | E | 64.7 mm | 51 mm | f/1.7 | 82 mm |
 | XCD 2.5/25V | V | 25 mm | 20 mm | f/2.5 | 72 mm |
 | XCD 2.5/38V | V | 38 mm | 30 mm | f/2.5 | 72 mm |
 | XCD 2.5/55V | V | 55 mm | 43 mm | f/2.5 | 72 mm |
